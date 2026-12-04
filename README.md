@@ -5,4 +5,6 @@ The Share destination feature for Apple Maps is a unified place to see all parti
 ![Hypothetical Visual](https://github.com/mcpemodmaker1/Hypothetical-Apple-Maps-Share-destination-feature-PRD-and-VISUAL/blob/main/participant%20visual.jpg)
 ![Hypothetical Visual](https://github.com/mcpemodmaker1/Hypothetical-Apple-Maps-Share-destination-feature-PRD-and-VISUAL/blob/main/Detailed%20look%20into%20feature.jpg)
 
-![Hypothetical PRD](https://github.com/mcpemodmaker1/Hypothetical-Apple-Maps-Share-destination-feature-PRD-and-VISUAL/blob/main/Apple%20maps%20feature%20PRD.pdf)
+## Link to Hypothetical PRD for Feature here: 
+
+https://github.com/mcpemodmaker1/Hypothetical-Apple-Maps-Share-destination-feature-PRD-and-VISUAL/blob/main/Apple%20maps%20feature%20PRD.pdf
