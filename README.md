@@ -1,0 +1,2 @@
+# Hypothetical-Apple-Maps-Share-destination-feature-PRD-and-VISUAL
+The Share destination feature for Apple Maps is a unified place to see all participants travel updates and location when meeting at the same location.
